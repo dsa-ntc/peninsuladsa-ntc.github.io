@@ -1,0 +1,448 @@
+- name: **California Red**
+  link: https://www.californiadsa.org/news
+  description: California DSA's bimonthly magazine
+  category: Affiliated with PDSA
+- name: **Bay Area Current**
+  link: https://bayareacurrent.com/
+  description: the Bay Area's brand-new leftist news site
+  category: Affiliated with PDSA
+- name: **Democratic Left**
+  link: https://democraticleft.dsausa.org/
+  description: DSA's official publication!
+  category: Affiliated with PDSA
+- name: Socialist Forum
+  link: https://socialistforum.dsausa.org/
+  description: venue for thoughtful discussion and debate among DSA members
+  category: Affiliated with PDSA
+- name: 404 Media
+  link: https://www.404media.co/
+  description: a journalist-founded digital media company exploring the ways technology is shaping–and is shaped by–our world
+  category: Other Sources
+- name: Aftermath
+  link: https://aftermath.site/
+  description: a worker-owned, reader-supported news site covering video games, the internet, and the cultures that surround them (many Kontaku alumni)
+  category: Other Sources
+- name: Breakthrough News
+  link: https://www.youtube.com/@BreakThroughNews
+  description: 501(c)3 nonprofit news organization that tells untold stories of resistance from poor and working-class communities
+  category: Other Sources
+- name: Cosmonaut Mag
+  link: https://cosmonautmag.com/
+  description: a Marxist magazine for revolutionary strategy
+  category: Other Sources
+- name: Defector
+  link: https://defector.com/
+  description: an employee-owned sports and culture website
+  category: Other Sources
+- name: Democracy Now!
+  link: https://www.democracynow.org/
+  description: daily, global, independent news hour hosted by award-winning journalists Amy Goodman and Juan González
+  category: Other Sources
+- name: Drop Site
+  link: https://www.dropsitenews.com
+  description: independent news on politics and war, founded by Ryan Grim, Jeremy Scahill, and veterans of _The Intercept_
+  category: Other Sources
+- name: Electronic Intifada
+  link: https://electronicintifada.net/
+  description: an independent online news publication focusing on Palestine
+  category: Other Sources
+- name: Fairness and Accuracy in Reporting (FAIR)
+  link: https://fair.org/
+  description: national progressive media watchdog group, challenging corporate media bias, spin and misinformation
+  category: Other Sources
+- name: First Thought
+  link: https://www.youtube.com/@firstthoughtnews
+  description: "Biased news"
+  category: Other Sources
+- name: The Intercept
+  link: https://theintercept.com/
+  description: "We investigate powerful individuals and institutions to expose corruption and injustice"
+  category: Other Sources
+- name: In These Times
+  link: https://inthesetimes.com/
+  description: independent nonprofit magazine dedicated to "advancing democracy and economic justice, informing movements for a more humane world, and providing an accessible forum for debate about the policies that shape our future"
+  category: Other Sources
+- name: Jacobin
+  link: https://jacobin.com/
+  description: "_Jacobin_ is a leading voice of the American left, offering socialist perspectives on politics, economics, and culture"
+  category: Other Sources
+- name: Jewish Currents
+  link: https://jewishcurrents.org/
+  description: award-winning magazine of politics, culture, and ideas
+  category: Other Sources
+- name: Majority Report
+  link: https://majorityreportradio.com/
+  description: daily political talk show with Sam Seder
+  category: Other Sources
+- name: Monthly Review
+  link: https://monthlyreview.org/
+  description: an independent socialist magazine
+  category: Other Sources
+- name: More Perfect Union
+  link: https://perfectunion.us/
+  description: an Emmy award-winning advocacy journalism nonprofit is built on a simple credo: “Building power for the working class”
+  category: Other Sources
+- name: The Nation
+  link: https://www.thenation.com/
+  description: independent US journalism and investigative reporting
+  category: Other Sources
+- name: Novara Media
+  link: https://novaramedia.com/
+  description: independent UK media organisation addressing the issues that are set to define the 21st century, from a crisis of capitalism to racism and climate change
+  category: Other Sources
+- name: Owen Jones
+  link: https://www.youtube.com/@OwenJonesTalks
+  description: independent channel with man-on-the-street interviews
+  category: Other Sources
+- name: The Real News Network
+  link: https://therealnews.com/
+  description: nonprofit media organization that "makes media connecting you to the movements, people, and perspectives that are advancing the cause of a more just, equal, and livable planet"
+  category: Other Sources
+- name: 5-4 Podcast
+  link: https://www.fivefourpod.com/
+  description: "5-4 is a podcast about how much the Supreme Court sucks"
+  category: Podcasts
+- name: ALAB Series
+  link: https://www.alabseries.com/
+  description: All Lawyers are Bastards, "an infrequent podcast series about the American legal system"
+  category: Podcasts
+- name: Blowback
+  link: https://blowback.show/
+  description: Co-hosts Brendan James and Noah Kulwin examine decades of US imperialism: the Iraq War (S1), the Cuban Revolution (S2), the Korean War (S3), the invasion of Afghanistan (S4), Indochina (S5), and Angola (S6 coming soon!).
+  category: Podcasts
+- name: Chapo Trap House
+  link: https://www.chapotraphouse.com/
+  description: an American socialist political comedy podcast
+  category: Podcasts
+- name: Citations Needed
+  link: https://citationsneeded.libsyn.com/
+  description: a podcast about the intersection of media, PR, and power, hosted by Nima Shirazi and Adam Johnson.
+  category: Podcasts
+- name: Class
+  link: https://education.dsausa.org/class-the-npec-podcast/
+  description: official podcast of DSA's National Political Education Committee (NPEC)
+  category: Podcasts
+- name: Corner Späti
+  link: https://www.theleftberlin.com/corner-spati/
+  description: 
+  category: Podcasts (Berlin + the rest of Europe) - "weekly discussions of a deteriorating world all from the comfort of your local smoke-filled Spätkauf"
+- name: Coyote Media
+  link: https://www.coyotemedia.org/
+  description: Independent Bay Area journalism with a bite!
+  category: Podcasts
+- name: Death Panel
+  link: https://www.deathpanel.net
+  description: "Politics, culture, and public policy from the left. Medicare for All now. Solidarity forever. Stay alive another week."
+  category: Podcasts
+- name: The Deprogram
+  link: https://www.youtube.com/@thedeprogram9999
+  description: "The only truly international, global, and anti-capitalist podcast you’ll find"
+  category: Podcasts
+- name: The Dig
+  link: https://thedigradio.com/
+  description: Daniel Denvir's Jacobin podcast on politics, history, and economics everywhere
+  category: Podcasts
+- name: Doomscroll
+  link: https://www.youtube.com/@doomscrollpodcast
+  description: Doomscroll explores online culture and politics in the 21st century
+  category: Podcasts
+- name: Dystopia Now
+  link: https://podcastaddict.com/podcast/dystopia-now/5677277
+  description: a show where a comedian (Kate Willett) and an academic (Emile Torres) explore the philosophies and religions of Silicon Valley and tech billionaires shaping our country, our world, and our future
+  category: Podcasts
+- name: Guerilla History
+  link: https://guerrillahistory.libsyn.com/
+  description: "a reconnaissance report of global history for the activist left, and aims to use the lessons of history to analyze the present"
+  category: Podcasts
+- name: Left on Red
+  link: https://podcasts.apple.com/us/podcast/left-on-red/id1675598831
+  description: "a Gen-X mom and gay millennial do socialism"
+  category: Podcasts
+- name: Leftist Reading
+  link: https://www.abnormalmapping.com/leftist-reading-rss
+  description: 
+  category: Podcasts
+- name: Mic Dicta Podcast
+  link: https://player.fm/series/mic-dicta
+  description: "America's Best Named Legal Podcast"
+  category: Podcasts
+- name: Reading _Capital_ With Comrades
+  link: https://www.liberationschool.org/reading-capital-with-comrades-podcast/
+  description: 
+  category: Podcasts
+- name: The Real News Podcast
+  link: https://podcasts.apple.com/ca/podcast/the-real-news-podcast/id640534918
+  description: 
+  category: Podcasts
+- name: Red Menace
+  link: https://redmenace.libsyn.com/
+  description: "explains and analyzes revolutionary theory and then applies its lessons to our contemporary conditions"
+  category: Podcasts
+- name: The Red Nation Podcast
+  link: https://www.therednation.org/
+  description: "Until Decolonization, Liberation, and Landback"
+  category: Podcasts
+- name: Revolutionary Left Radio
+  link: https://revolutionaryleftradio.libsyn.com/
+  description: "explores political philosophy, history, science, religion, culture, art, and struggle through a socialist lens"
+  category: Podcasts
+- name: System Crash
+  link: https://www.audacy.com/podcast/system-crash-28cdd/episodes
+  description: a weekly tech news show for you — the people Silicon Valley is happening to. Hosted by Paris Marx and Brian Merchant
+  category: Podcasts
+- name: Tech Won’t Save Us
+  link: https://techwontsave.us/
+  description: "Silicon Valley promised us progress. That’s not what it delivered."
+  category: Podcasts
+- name: This Machine Kills
+  link: https://www.patreon.com/thismachinekills
+  description: "agitprop against innovation and capital"
+  category: Podcasts
+- name: Trash Futures
+  link: https://trashfuture.co.uk/
+  description: 
+  category: Podcasts (UK) - "a podcast about business success and making yourself smarter with the continued psychic trauma of capitalism"
+- name: Trillbilly Worker's Party
+  link: https://trillbillyworkersparty.com/
+  description: 
+  category: Podcasts (American South) - "born to party, forced to work"
+- name: TrueAnon
+  link: https://player.fm/series/2526134
+  description: "a podcast about your enemies made by your friends"
+  category: Podcasts
+- name: Well There's Your Problem
+  link: https://www.wtyppod.com/
+  description: "a podcast about engineering disasters and systemic failures, from a leftist perspective, with jokes"
+  category: Podcasts
+- name: A More Civilized Age
+  link: https://amorecivilizedage.net/
+  description: "Dive headfirst into the fall of the Galactic Republic, debate which Jedi is messiest, and dig into the themes and politics of The Clone Wars"
+  category: Media Criticism
+- name: Abnormal Mapping's The Great Gundam Project
+  link: https://www.abnormalmapping.com/#/ggp/
+  description: "full summaries of every episode as we go deeper and deeper into expanded class consciousness"
+  category: Media Criticism
+- name: Game Studies Study Buddies
+  link: https://rangedtouch.com/game-studies-study-buddies/
+  description: "academic games studies available for audiences outside of academia, text by text"
+  category: Media Criticism
+- name: If Books Could Kill
+  link: https://www.patreon.com/IfBooksPod
+  description: "The airport bestsellers that captured our hearts and ruined our minds"
+  category: Media Criticism
+- name: Just King Things
+  link: https://rangedtouch.com/just-king-things/
+  description: "monthly podcast about reading the books of Stephen King in publication order"
+  category: Media Criticism
+- name: Maintenance Phase
+  link: https://www.maintenancephase.com/
+  description: "Wellness and weight loss, debunked and decoded"
+  category: Media Criticism
+- name: Remap Radio
+  link: https://remapradio.com/
+  description: a weekly video game news and discussion podcast
+  category: Media Criticism
+- name: Shut Up & Sit Down
+  link: https://www.shutupandsitdown.com/
+  description: "The world's best board game review show"
+  category: Media Criticism
+- name: You’re Wrong About
+  link: https://yourewrongabout.com/
+  description: "Mike and Sarah are journalists obsessed with the past. Every week they reconsider an event, person or phenomenon that’s been miscast in the public imagination."
+  category: Media Criticism
+- name: Central_Committee
+  link: https://www.twitch.tv/central_committee
+  description: 
+  category: Streamers
+- name: Hasan Piker / HasanAbi
+  link: https://youtube.com/@hasanabi
+  description: 
+  category: Streamers
+- name: Northern Lion
+  link: https://www.twitch.tv/northernlion
+  description: 
+  category: Streamers
+- name: 1Dime
+  link: https://www.youtube.com/@1Dimee
+  description: 
+  category: Video Essayists
+- name: Bes D. Marx
+  link: https://www.youtube.com/@BesDMarx
+  description: 
+  category: Video Essayists
+- name: Boy Boy
+  link: https://www.youtube.com/@Boy_Boy
+  description: 
+  category: Video Essayists
+- name: Charles H Kerr Publishing
+  link: https://charleshkerr.com/
+  description: 
+  category: Video Essayists
+- name: F.D Signifier
+  link: https://www.youtube.com/@FDSignifire
+  description: 
+  category: Video Essayists
+- name: Folding Ideas
+  link: https://www.youtube.com/c/FoldingIdeas
+  description: 
+  category: Video Essayists
+- name: Hbomberguy
+  link: https://www.youtube.com/@hbomberguy
+  description: 
+  category: Video Essayists
+- name: Innuendo Studies
+  link: https://www.youtube.com/@InnuendoStudios
+  description: 
+  category: Video Essayists
+- name: Lady Izdihar
+  link: https://www.youtube.com/@LadyIzdihar
+  description: 
+  category: Video Essayists
+- name: Leeja Miller
+  link: https://www.youtube.com/@LeejaMiller
+  description: 
+  category: Video Essayists
+- name: The Michael Brooks Show
+  link: https://www.youtube.com/@TheMichaelBrooksShow
+  description: 
+  category: Video Essayists
+- name: Michael Burns
+  link: https://www.youtube.com/@MichaelOBurns
+  description: 
+  category: Video Essayists
+- name: Noah Samsen
+  link: https://www.youtube.com/@noahsamsen
+  description: 
+  category: Video Essayists
+- name: People Make Games
+  link: https://www.youtube.com/@PeopleMakeGames
+  description: 
+  category: Video Essayists
+- name: Radical Planning
+  link: https://www.youtube.com/@radicalplanning
+  description: 
+  category: Video Essayists
+- name: Second Thought
+  link: https://www.youtube.com/@SecondThought
+  description: 
+  category: Video Essayists
+- name: Some More News
+  link: https://www.youtube.com/@SMN
+  description: 
+  category: Video Essayists
+- name: Three Arrows
+  link: https://www.youtube.com/@ThreeArrows
+  description: 
+  category: Video Essayists
+- name: Yugopnik
+  link: https://www.youtube.com/@YUGOPNIK
+  description: 
+  category: Video Essayists
+- name: Zoe Bee
+  link: https://www.youtube.com/@zoe_bee
+  description: 
+  category: Video Essayists
+- name: Means TV
+  link: https://means.tv/
+  description: "the world's first worker-owned, anti-capitalist streaming service"
+  category: Miscellaneous
+- name: Technology Connections
+  link: https://www.youtube.com/@TechnologyConnections
+  description: 
+  category: Miscellaneous
+- name: Alex Press
+  link: https://twitter.com/alexnpress
+  description: 
+  category: Blogs
+- name: Ettingermentum
+  link: https://www.ettingermentum.news/
+  description: 
+  category: Blogs
+- name: Left in the Bay
+  link: https://leftinthebay.com/
+  description: 
+  category: Blogs
+- name: AK Press
+  link: https://www.akpress.org/
+  description: 
+  category: Publishers
+- name: City Lights
+  link: https://citylights.com/
+  description: 
+  category: Publishers
+- name: Foreign Languages Press
+  link: https://flpress.storenvy.com/
+  description: 
+  category: Publishers
+- name: Haymarket Books
+  link: https://www.haymarketbooks.org/
+  description: 
+  category: Publishers
+- name: Marxist-Leninist Reading Hub
+  link: https://www.mlreadinghub.org/
+  description: 
+  category: Publishers
+- name: The New Press
+  link: https://thenewpress.com/
+  description: 
+  category: Publishers
+- name: PM Press
+  link: https://www.pmpress.org/
+  description: 
+  category: Publishers
+- name: Verso Books
+  link: https://www.versobooks.com/
+  description: 
+  category: Publishers
+- name: B Street Books
+  link: https://www.bstreetbooks.com/
+  description: Burlingame
+  category: Bookstores
+- name: Bound Together
+  link: https://boundtogether.org/
+  description: San Francisco (the Haight)
+  category: Bookstores
+- name: City Lights
+  link: https://citylights.com/
+  description: San Francisco (North Beach)
+  category: Bookstores
+- name: Fireside Books & More
+  link: https://firesiderwc.com/
+  description: Redwood City
+  category: Bookstores
+- name: Dog Eared Books
+  link: https://www.dogearedbooks.com/
+  description: San Francisco (the Mission)
+  category: Bookstores
+- name: Marcus Books
+  link: https://www.marcusbooks.com/
+  description: Oakland
+  category: Bookstores
+- name: Moments Cooperative & Community Space
+  link: https://www.momentscooperative.com/
+  description: Oakland
+  category: Bookstores
+- name: Recycle Bookstore
+  link: https://www.recyclebookstore.com/
+  description: San Jose
+  category: Bookstores
+- name: 518 Valencia
+  link: http://518valencia.org/
+  description: San Francisco ([map](https://maps.app.goo.gl/GaQQQtkdYNzanBhi6))
+  category: Other Third Spaces
+- name: Noisebridge
+  link: https://www.noisebridge.net/wiki/Noisebridge
+  description: San Francisco ([map](https://maps.app.goo.gl/Sr6t5n5xaKidF9DJ8))
+  category: Other Third Spaces
+- name: San Mateo County Library
+  link: https://smcl.org/
+  description: 
+  category: Other Third Spaces
+- name: San Francisco Public Library
+  link: https://sfpl.org/
+  description: 
+  category: Other Third Spaces
+- name: Santa Clara County Library District
+  link: https://sccld.org/
+  description: 
+  category: Other Third Spaces
