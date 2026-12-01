@@ -33,6 +33,9 @@
 @import "dsa/typescale.scss";
 @import "dsa/buttons.scss";
 
+// Sign up form for mailchimp
+// Technically applied on every page, but should only apply to the form itself
+@import "mailchimp/mailchimp-classic.scss";
 
 @media (min-width: 1200px) {
     .container{
