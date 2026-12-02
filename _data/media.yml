@@ -1,12 +1,12 @@
-- name: **California Red**
+- name: California Red
   link: https://www.californiadsa.org/news
   description: California DSA's bimonthly magazine
   category: Affiliated with PDSA
-- name: **Bay Area Current**
+- name: Bay Area Current
   link: https://bayareacurrent.com/
   description: the Bay Area's brand-new leftist news site
   category: Affiliated with PDSA
-- name: **Democratic Left**
+- name: Democratic Left
   link: https://democraticleft.dsausa.org/
   description: DSA's official publication!
   category: Affiliated with PDSA
@@ -80,7 +80,7 @@
   category: Other Sources
 - name: More Perfect Union
   link: https://perfectunion.us/
-  description: an Emmy award-winning advocacy journalism nonprofit is built on a simple credo: “Building power for the working class”
+  description: "an Emmy award-winning advocacy journalism nonprofit is built on a simple credo: “Building power for the working class”"
   category: Other Sources
 - name: The Nation
   link: https://www.thenation.com/
@@ -108,7 +108,7 @@
   category: Podcasts
 - name: Blowback
   link: https://blowback.show/
-  description: Co-hosts Brendan James and Noah Kulwin examine decades of US imperialism: the Iraq War (S1), the Cuban Revolution (S2), the Korean War (S3), the invasion of Afghanistan (S4), Indochina (S5), and Angola (S6 coming soon!).
+  description: "Co-hosts Brendan James and Noah Kulwin examine decades of US imperialism: the Iraq War (S1), the Cuban Revolution (S2), the Korean War (S3), the invasion of Afghanistan (S4), Indochina (S5), and Angola (S6 coming soon!)."
   category: Podcasts
 - name: Chapo Trap House
   link: https://www.chapotraphouse.com/
