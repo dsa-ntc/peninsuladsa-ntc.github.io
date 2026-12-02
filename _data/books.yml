@@ -1,14 +1,4 @@
 upcoming:
-  - title: Ideas for the Struggle
-    author: Marta Harnecker
-    description: 
-    url: https://socialist-alliance.org/sites/default/files/ideas_for_the_struggle.pdf
-    printout: true
-    sessions:
-      - date: December 1st
-        location:
-        chapters: 1-4
-    cover: ideasforthestruggle.jfif
   - title: Automation and the Future of Work
     author: Aaron Benananov
     description:
@@ -16,7 +6,7 @@ upcoming:
     cover: automationandthefutureofwork.jfif
     sessions:
       - date: December 15th
-        location:
+        location: Gourmet Haus Stadt
   - title: Social Reform or Revolution?
     author: Rosa Luxemburg
     description:
@@ -38,6 +28,16 @@ upcoming:
 past:
   - year: 2026
     books:
+    - title: Ideas for the Struggle
+      author: Marta Harnecker
+      description: 
+      url: https://socialist-alliance.org/sites/default/files/ideas_for_the_struggle.pdf
+      printout: true
+      sessions:
+      - date: December 1st
+        location:
+        chapters: 1-4
+      cover: ideasforthestruggle.jfif
     - title: The Case for Letting Malibu Burn
       author: Mike Davis
       description:
