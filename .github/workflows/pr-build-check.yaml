@@ -1,4 +1,4 @@
-# build job contents copied from upstream, with some steps removed
+# build job contents referenced from upstream
 # https://github.com/actions/starter-workflows/blob/main/pages/jekyll-gh-pages.yml
 # this is the closest to what github's classic pages experience does
 
@@ -16,6 +16,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
@@ -23,3 +27,6 @@ jobs:
           destination: ./_site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
+      - name: Run html-proofer (results ignored, ok if this fails for now)
+        run: bundle exec htmlproofer ./_site --disable-external
+        continue-on-error: true
