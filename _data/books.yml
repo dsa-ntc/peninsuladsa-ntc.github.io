@@ -1,28 +1,33 @@
 upcoming:
   - title: Automation and the Future of Work
     author: Aaron Benanav
-    description:
+    description: |
+      A consensus-shattering account of automation technologies and their effect on workplaces and the labor market
+
+      In this consensus-shattering account of automation technologies, Aaron Benanav investigates the economic trends that will shape our working lives far into the future.
+
+      Silicon Valley titans, politicians, techno-futurists, and social critics have united in arguing that we are on the cusp of an era of rapid technological automation, heralding the end of work as we know it. But does the muchdiscussed “rise of the robots” really explain the long-term decline in the demand for labor?
+
+      Automation and the Future of Work uncovers the deep weaknesses of twenty-first-century capitalism and the reasons why the engine of economic growth keeps stalling. Equally important, Benanav goes on to salvage from automation discourse its utopian content: the positive vision of a world without work. What social movements, he asks, are required to propel us into post-scarcity if technological innovation alone can’t deliver it? In response to calls for a permanent universal basic income that would maintain a growing army of redundant workers, he offers a groundbreaking counterproposal.
     url: https://bookshop.org/p/books/automation-and-the-future-of-work-aaron-benanav/ac484ccc493cc2d1?ean=9781839761324
-    cover: automationandthefutureofwork.jfif
+    cover: https://images-us.bookshop.org/ingram/9781839761324.jpg
     sessions:
-      - date: December 15th
-        location: Gourmet Haus Stadt
+      - date: 2026-12-15
+        location: "[Gourmet Haus Stadt](https://maps.app.goo.gl/NyU7M18i4hqBPZfP7)"
   - title: Social Reform or Revolution?
     author: Rosa Luxemburg
     description:
     url: https://ycl.org.uk/wp-content/uploads/2021/11/C03-Reform-or-Revolution.pdf
     cover:
     sessions:
-      - date: January 5th
-        location:
+      - date: 2027-01-05
   - title: 'Imperialism: The Highest Stage of Capitalism'
     author: Vladimir Lenin
     description:
     url: https://www.readingfromtheleft.com/Books/Classics/LeninImperialism.pdf
     cover:
     sessions:
-      - date: January 19th
-        location:
+      - date: 2027-01-19
 past:
   - year: 2026
     books:

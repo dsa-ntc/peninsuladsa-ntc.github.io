@@ -1,0 +1,26 @@
+---
+<section class="container">
+  <div class="row">
+    <div class="col-md-3">
+      <img src="{{ include.book.cover | default: "/assets/images/book-covers/missing.png" }}" alt="Book cover for {{ include.book.title | escape }}" style="width: 100%; height: auto;">
+    </div>
+    <div class="col-md-9" markdown="1">
+
+#### [{{ include.book.title }}]({{ include.book.url }}) by {{ include.book.author }}
+
+{{ include.book.description }}
+
+{% if include.book.printout %}
+Free printouts available!
+{% endif %}
+
+##### Sessions
+{% for session in include.book.sessions %}
+- {{ session.date | date: "%A, %b %d, %Y"}}
+  {%- if session.location %} at {{session.location}} {%- endif %}
+  {%- if session.chapters %}: Chapters {{session.chapters}} {%- endif %}
+{% endfor %}
+
+</div>
+</div>
+</section>
